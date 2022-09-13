@@ -4,8 +4,14 @@
 - [Setup](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#setup)
 - [Run the Project](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#run-the-project)
 
-**Trigger**
-- [UserDefinedServiceSampleOrderFieldValueValidation](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/UserDefinedServiceSampleOrderFieldValueValidation-Trigger)
+**Cloud**
+- [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+
+    - [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+
+- [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
+
+    - [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
 
 **User Defined Class**
 
