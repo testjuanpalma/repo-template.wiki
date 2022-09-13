@@ -9,6 +9,12 @@ Yape Documentation
 - [History](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 - [Yape 3.0](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 
+## Open standars
+
+- [open](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+
+    - [open](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+
 ## Devops
 
 **Cloud**
