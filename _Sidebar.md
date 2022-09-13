@@ -10,21 +10,21 @@ Yape Documentation
 - [Setup](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#setup)
 - [Run the Project](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#run-the-project)
 
-### Devops
+## Devops
 
-    **Cloud**
+**Cloud**
+- [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+
     - [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 
-        - [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+- [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
 
     - [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
 
-        - [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
+**User Defined Class**
 
-    **User Defined Class**
+- [BicycleModelData User Defined Class](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/BicyclePartData-User-Defined-Class)
 
-    - [BicycleModelData User Defined Class](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/BicyclePartData-User-Defined-Class)
-
-    **User Defined Service**
-    - [ProductSearchUserDefinedService](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/Product-Search-User-Defined-Service)
+**User Defined Service**
+- [ProductSearchUserDefinedService](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/Product-Search-User-Defined-Service)
 
