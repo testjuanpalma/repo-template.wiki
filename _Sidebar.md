@@ -16,7 +16,7 @@ Yape Documentation
 
     - [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 
-**Azure**
+- [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 
     - [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
 
