@@ -22,9 +22,9 @@ Documentation
 
     - [Architecture](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 
-- [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+- [Azure](https://github.com/testjuanpalma/repo-template/wiki/Diagram#diagram-1-doc)
 
-    - [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
+    - [Azure](https://github.com/testjuanpalma/repo-template/wiki/Diagram#diagram-1-doc)
 
 **Databases**
 
