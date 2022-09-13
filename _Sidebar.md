@@ -5,10 +5,9 @@ Yape Documentation
 
 
 **Home**
-- [Introduction](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#introduction)
-- [Objects](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#objects)
-- [Setup](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#setup)
-- [Run the Project](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki#run-the-project)
+- [WhatIs](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+- [History](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
+- [Yape 3.0](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Architecture/Diagram.md)
 
 ## Devops
 
@@ -21,10 +20,16 @@ Yape Documentation
 
     - [Azure](https://github.com/testjuanpalma/repo-template/blob/main/docs/devops/Cloud/Azure/Azure.md)
 
-**User Defined Class**
+**Databases**
 
-- [BicycleModelData User Defined Class](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/BicyclePartData-User-Defined-Class)
+**GitHub**
 
-**User Defined Service**
-- [ProductSearchUserDefinedService](https://github.com/smehta-veeva/vsdk-user-defined-service-sample/wiki/Product-Search-User-Defined-Service)
+**IaaC**
 
+**IdP**
+
+**Kubernetes**
+
+**Monitoring**
+
+**Network**
